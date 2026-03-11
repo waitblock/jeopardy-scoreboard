@@ -15,6 +15,10 @@ function render(){
 
       <button onclick="changeScore(${index},100)">+100</button>
       <button onclick="changeScore(${index},-100)">-100</button>
+      <button onclick="changeScore(${index},500)">+500</button>
+      <button onclick="changeScore(${index},-500)">-500</button>
+
+      <button onclick="deleteTeam(${index})">x</button>
     `
 
     container.appendChild(div)
@@ -37,4 +41,11 @@ function editName(index,name){
 function changeScore(index,amount){
   teams[index].score += amount
   render()
+}
+
+function deleteTeam(index){
+  if (confirm("Delete this team?")) {
+    teams.splice(index,1)
+    render()
+  }
 }

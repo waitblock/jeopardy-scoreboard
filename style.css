@@ -47,3 +47,9 @@ button{
   margin:5px;
   font-size:16px;
 }
+
+.team button:last-child{
+  background:red;
+  color:white;
+  font-weight:bold;
+}
